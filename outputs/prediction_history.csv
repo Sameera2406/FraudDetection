@@ -1,0 +1,3 @@
+Timestamp,Mode,Transactions,Fraud,Legitimate,Average Risk (%)
+2026-08-04 21:48:41,Demo Dataset,400,42,358,10.54
+2026-08-04 21:50:55,Batch Prediction,4992,479,4513,9.600000381469727
