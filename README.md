@@ -33,27 +33,9 @@ A machine learning-powered web application for detecting fraudulent credit card 
 
 ## 📂 Project Structure
 
-FraudDetection/
-│── dataset/
-│── models/
-│   ├── fraud_model.pkl
-│   ├── scaler.pkl
-│   ├── metrics.json
-│   ├── model_comparison.json
-│   └── feature_importance.json
-│
-│── outputs/
-│── pages/
-│   ├── Dashboard.py
-│   ├── EDA.py
-│   ├── Model_Comparison.py
-│   └── Model_Performance.py
-│
-│── app.py
-│── utils.py
-│── train_model.py
-│── requirements.txt
-
+<p align="center">
+  <img src="project_structure.png.png" alt="Project Structure" width="700">
+</p>
 
 ## ⚙️ Installation
 
