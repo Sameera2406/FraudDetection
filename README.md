@@ -32,6 +32,7 @@ A machine learning-powered web application for detecting fraudulent credit card 
 
 ## 📂 Project Structure
 
+```text
 CreditFraudDetection/
 ├── dataset/
 │   └── demo_sample.csv
@@ -55,7 +56,8 @@ CreditFraudDetection/
 ├── utils.py
 ├── train_model.py
 ├── requirements.txt
-
+└── .gitignore
+```
 
 ## ⚙️ Installation
 
