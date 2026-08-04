@@ -30,12 +30,32 @@ A machine learning-powered web application for detecting fraudulent credit card 
 - Plotly
 - Joblib
 
-
 ## 📂 Project Structure
 
-<p align="center">
-  <img src="project_structure.png.png" alt="Project Structure" width="700">
-</p>
+CreditFraudDetection/
+├── dataset/
+│   └── demo_sample.csv
+│
+├── models/
+│   ├── fraud_model.pkl
+│   ├── scaler.pkl
+│   ├── feature_importance.json
+│   ├── metrics.json
+│   └── model_comparison.json
+│
+├── outputs/
+│
+├── pages/
+│   ├── Dashboard.py
+│   ├── EDA.py
+│   ├── Model_Comparison.py
+│   └── Model_Performance.py
+│
+├── app.py
+├── utils.py
+├── train_model.py
+├── requirements.txt
+
 
 ## ⚙️ Installation
 
